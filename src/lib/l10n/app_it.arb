@@ -1,0 +1,270 @@
+{
+    "library": "Libreria",
+    "search": "Ricerca",
+    "updateLibrary": "Aggiorna libreria",
+    "allowedFileExtensions": "Estensioni file permesse",
+    "allowedFileExtensionsDescription": "Una lista separata da virgola di estensioni file permesse. Maiuscolo o minuscolo non importa. Se non sei certo di quello che stai facendo, limitati a usare quelle predefinite.",
+    "numberOfBlockedFiles": "Numero di file bloccati al momento: {blockedFiles}",
+    "@numberOfBlockedFiles": {
+        "placeholders": {
+            "blockedFiles": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "playback": "Riproduzione",
+    "playAlbumsInOrderDescription": "Quando clicchi una canzone in un album, le canzoni saranno riprodotte in ordine invece di mantenere la modalità di riproduzione precedente.",
+    "albumOfTheDay": "Album del Giorno",
+    "lastPlayed": "Ultime riproduzioni",
+    "noHistoryYet": "Ancora niente da vedere qui. Riproduci qualcosa.",
+    "nSongs": "{count, plural, =0{nessuna canzone} =1{una canzone} other{{count} canzoni}}",
+    "@nSongs": {
+        "placeholders": {
+            "count": {
+                "type": "num"
+            }
+        }
+    },
+    "album": "Album",
+    "playlist": "Playlist",
+    "normalMode": "Modalità normale",
+    "sortingFilterSettings": "Impostazioni ordinamento e filtri",
+    "maxNumberEntries": "Numero massimo di elementi",
+    "creationDate": "Data di creazione",
+    "lastTimePlayed": "Data dell'ultima riproduzione",
+    "both": "Entrambe",
+    "playlistsOnly": "Solo playlist",
+    "smartlistsOnly": "Solo liste intelligenti",
+    "displaySettings": "Impostazioni visualizzazione",
+    "addSmartlist": "Aggiungi una lista intelligente",
+    "addPlaylist": "Aggiungi una playlist",
+    "createPlaylist": "Crea una playlist",
+    "filterLikes": "\"Mi piace\" tra {min} e {max}",
+    "@filterLikes": {
+        "placeholders": {
+            "min": {
+                "type": "int"
+            },
+            "max": {
+                "type": "int"
+            }
+        }
+    },
+    "minPlayCount": "Numero riproduzioni minimo",
+    "minYear": "Anno minimo",
+    "selectArtistsInclude": "Seleziona artisti da includere: {num} selezionati.",
+    "@selectArtistsInclude": {
+        "placeholders": {
+            "num": {
+                "type": "int"
+            }
+        }
+    },
+    "includeAllArtists": "Includi tutti gli artisti se nessuno è selezionato.",
+    "orderSettings": "Impostazioni ordinamento",
+    "orderSettingsDescription": "Riordina le opzioni per cambiare le priorità.",
+    "createSmartlist": "Crea una lista intelligente",
+    "editSmartlist": "Modifica la lista intelligente",
+    "play": "Riproduci",
+    "appendToQueued": "Aggiungi alle canzoni messe in coda manualmente",
+    "highlights": "In evidenza",
+    "shuffle": "Casuale",
+    "selectArtists": "Seleziona artisti",
+    "removeFromQueue": "Rimuovi dalla coda",
+    "nameMustNotBeEmpty": "Il nome non può essere vuoto.",
+    "moreAvailable": "altre {num} disponibili",
+    "@moreAvailable": {
+        "placeholders": {
+            "num": {
+                "type": "int"
+            }
+        }
+    },
+    "year": "Anno",
+    "alwaysPlayPrevious": "Riproduci sempre prima la canzone precedente",
+    "alwaysPlayNext": "Riproduci sempre la canzone successiva dopo",
+    "excludeShuffleAllSong": "Escludi quando si mischiano tutte le canzoni.",
+    "excludeShuffleSong": "Escludi quando in modalità casuale.",
+    "setupLibraryDescription": "Seleziona cartelle, estensioni file incluse, ecc.",
+    "yourLibrary": "La Tua Libreria:",
+    "noFoldersSelected": "Ancora nessuna cartella selezionata.",
+    "addFolder": "Aggiungi cartella",
+    "availableFromImport": "Disponibile da dati importati:",
+    "importVerb": "Importa",
+    "@importVerb": {
+        "description": "This means the verb of importing something - not the noun."
+    },
+    "miscellaneous": "Miscellanea",
+    "exportData": "Esporta dati",
+    "imported": "Importato",
+    "songsAlbumsArtists": "Canzoni, Album, e Artisti",
+    "dataExportedTo": "Dati esportati a:\n{path}",
+    "@dataExportedTo": {
+        "placeholders": {
+            "path": {
+                "type": "String"
+            }
+        }
+    },
+    "openBattery": "Apri impostazioni batteria",
+    "disableBattery": "Disabilita l'ottimizzazione per mucke per risolvere problemi di notifiche.",
+    "disabledBattery": "L'ottimizzazione batteria è disabilitata.",
+    "favorites": "Preferiti",
+    "newlyAdded": "Aggiunte di recente",
+    "customizeHomePage": "Personalizza Pagina Home",
+    "create": "Crea",
+    "created": "Creato",
+    "home": "Home",
+    "settings": "Impostazioni",
+    "noSongsYet": "Sembra che tu non abbia alcuna canzone nella tua libreria: Vai nelle impostazioni, aggiungi le tue cartelle della musica, e aggiorna la tua libreria.",
+    "artistsAlbumsSongs": "{artistCount} artisti, {albumCount} album, {songCount} canzoni",
+    "@artistsAlbumsSongs": {
+        "placeholders": {
+            "artistCount": {
+                "type": "int",
+                "example": "3"
+            },
+            "albumCount": {
+                "type": "int",
+                "example": "6"
+            },
+            "songCount": {
+                "type": "int",
+                "example": "60"
+            }
+        }
+    },
+    "manageLibraryFolders": "Gestisci cartelle libreria",
+    "manageBlockedFiles": "Gestisci file bloccati",
+    "history": "Cronologia",
+    "playAlbumsInOrder": "Riproduci album in ordine",
+    "countSongsPlayed": "Considera le canzoni riprodotte dopo il: {percentage}%",
+    "@countSongsPlayed": {
+        "placeholders": {
+            "percentage": {
+                "type": "int"
+            }
+        }
+    },
+    "blockedFiles": "File Bloccati",
+    "homeCustomization": "Personalizzazione Home",
+    "artistOfTheDay": "Artista del Giorno",
+    "libraryFolders": "Cartelle Libreria",
+    "shuffleAll": "Mischia Tutto",
+    "addWidgetToHome": "Aggiungi un Widget alla Tua Schermata Home",
+    "song": "Canzone",
+    "noPlaylistsYet": "Ancora nessuna playlist. Puoi aggiungerle nella libreria.",
+    "allSongs": "Tutte le Canzoni",
+    "songs": "Canzoni",
+    "playlists": "Playlist",
+    "smartlist": "Lista intelligente",
+    "albums": "Album",
+    "name": "Nome",
+    "shuffleMode": "Modalità casuale",
+    "artist": "Artista",
+    "artists": "Artisti",
+    "smartlists": "Liste intelligenti",
+    "favShuffleMode": "Modalità casuale preferiti",
+    "changeDate": "Data di modifica",
+    "ascending": "Crescente",
+    "descending": "Decrescente",
+    "editPlaylist": "Modifica la playlist",
+    "excludeAlways": "Escludi solo le canzoni contrassegnate con \"escludi sempre\".",
+    "dontExclude": "Non escludere alcuna canzone.",
+    "customizeCover": "Personalizza la copertina",
+    "playbackMode": "Modalità riproduzione",
+    "excludeInShuffle": "Escludi tutte le canzoni contrassegnate per l'esclusione in modalità casuale.",
+    "excludeAllSongs": "Escudi tutte le canzoni contrassegnate per l'esclusione.",
+    "limitSongs": "Limita numero di canzoni",
+    "filterSettings": "Impostazioni Filtro",
+    "maxPlayCount": "Numero riproduzioni massimo",
+    "maxYear": "Anno massimo",
+    "excludeArtists": "Escludi artisti selezionati",
+    "selectArtistsExclude": "Seleziona artisti da escludere: {num} selezionati.",
+    "@selectArtistsExclude": {
+        "placeholders": {
+            "num": {
+                "type": "int"
+            }
+        }
+    },
+    "nSongsSelected": "{count, plural, =0{nessuna canzone selezionata} =1{una canzone selezionata} other{{count} canzoni selezionate}}",
+    "@nSongsSelected": {
+        "placeholders": {
+            "count": {
+                "type": "num"
+            }
+        }
+    },
+    "playNext": "Riproduci successiva",
+    "addToQueue": "Aggiungi alla coda",
+    "disc": "Disco",
+    "blockFromLibrary": "Rimuovi e blocca dalla libreria",
+    "currentlyPlaying": "In riproduzione",
+    "nSongsInQueue": "{count, plural, =0{nessuna canzone} =1{una canzone} other{{count} canzoni}} in coda",
+    "@nSongsInQueue": {
+        "placeholders": {
+            "count": {
+                "type": "num"
+            }
+        }
+    },
+    "playCount": "Numero riproduzioni",
+    "likeCount": "Numero \"mi piace\"",
+    "artistName": "Nome artista",
+    "finish": "Fine",
+    "songTitle": "Titolo canzone",
+    "timeAdded": "Data di aggiunta",
+    "nextUp": "Avanti",
+    "addToPlaylist": "Aggiungi a playlist",
+    "removeFromPlaylist": "Rimuovi da playlist",
+    "previousSong": "precendente",
+    "cancel": "Annulla",
+    "playedNTimes": "{count, plural, =0{non ancora riprodotta} =1{riprodotta una volta} other{riprodotta {count} volte}}",
+    "@playedNTimes": {
+        "placeholders": {
+            "count": {
+                "type": "num"
+            }
+        }
+    },
+    "dontExcludeSong": "Non escludere questa canzone.",
+    "alwaysExcludeSong": "Escludi sempre questa canzone.",
+    "welcomeToMucke": "Benvenuti a mucke!",
+    "setupLibrary": "Configura Libreria",
+    "importData": "Importa dati",
+    "exportDescription": "Seleziona i dati che vuoi esportare. Di base, tutto è esportato. Quando esporti, puoi selezionare una cartella in cui il file è salvato.",
+    "yourPlaylists": "Le Tue Playlist",
+    "importDataDescription": "Importa i tuoi dati da un'installazione mucke precedente.",
+    "scan": "Scansiona",
+    "use": "Usa",
+    "reset": "Reset",
+    "blockedFilesDescription": "File bloccati dai dati importati. Solo i riscontri esatti saranno esclusi dalla scansione della libreria. Altri file possono essere bloccati più tardi nell'app.",
+    "songMetaData": "Metadati Canzone",
+    "metaDataAvailable": "Metadati per {num} canzoni disponibili",
+    "@metaDataAvailable": {
+        "placeholders": {
+            "num": {
+                "type": "int"
+            }
+        }
+    },
+    "importLibData": "Importa Dati Libreria",
+    "favoritesDesc": "Contiene tutte le canzoni che ti piacciono.",
+    "metaDataDescription": "Importa \"mi piace\", blocchi ecc.",
+    "dataExportFailed": "Esportazione dati fallita!",
+    "librarySettings": "Impostazioni Libreria",
+    "batteryExplanation": "Da Android 12 in poi, l'ottimizzazione batteria causa un errore con la notifica dopo aver perso il focus dell'audio, per esempio quando si riceve una chiamata. Disabilitare l'ottimizzazione per mucke risolve il problema.",
+    "back": "Indietro",
+    "newlyAddedDesc": "Contiene le 100 canzoni che sono state aggiunte per ultime.",
+    "createSmartlists": "Crea liste intelligenti",
+    "next": "Prossima",
+    "errorReadData": "Errore nella lettura del file di dati.",
+    "createSmartlistsDesc": "Crea liste intelligenti consigliate per migliorare la tua esperienza di ascolto. Puoi personalizzare queste liste più tardi.",
+    "noShuffle": "Nessuna (mantieni la modalità casuale corrente)",
+    "systemSettings": "Impostazioni di Sistema",
+    "manageExternalExplanation": "Garantire questo permesso può migliorare significativamente la velocità della libreria. Non cambia il comportamento dell'app in altri modi.",
+    "grantManagePermission": "Dai permesso di gestire tutti i file.",
+    "managePermissionSubtitle": "Revocare il permesso risulterà in un riavvio dell'app."
+}

@@ -1,0 +1,503 @@
+{
+  "home": "Home",
+  "@home": {},
+  "customizeHomePage": "Customize Home Page",
+  "@customizeHomePage": {},
+  "settings": "Settings",
+  "@settings": {},
+  "noSongsYet": "Looks like you don't have any songs in your library: Go to settings, add your music folders, and update your library.",
+  "@noSongsYet": {},
+  "library": "Library",
+  "@library": {},
+  "search": "Search",
+  "@search": {},
+  "updateLibrary": "Update library",
+  "@updateLibrary": {},
+  "rescanAll": "Rescan all files (slow)",
+  "@rescanAll": {},
+  "artistsAlbumsSongs": "{artistCount} artists, {albumCount} albums, {songCount} songs",
+  "@artistsAlbumsSongs": {
+    "placeholders": {
+      "artistCount": {
+        "type": "int",
+        "example": "3"
+      },
+      "albumCount": {
+        "type": "int",
+        "example": "6"
+      },
+      "songCount": {
+        "type": "int",
+        "example": "60"
+      }
+    }
+  },
+  "scanSuccessful": "Library scan completed.",
+  "@scanSuccessful": {},
+  "scanFailed": "{count, plural, =1{1 scan failure} other{{count} scan failures}}",
+  "@scanFailed": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "scanPermissionDenied": "Audio permission required to scan the library.",
+  "@scanPermissionDenied": {},
+  "scanErrorDetails": "Details",
+  "@scanErrorDetails": {},
+  "scanFailures": "Scan failures",
+  "@scanFailures": {},
+  "scanFailureStage": "Stage",
+  "@scanFailureStage": {},
+  "scanStageMetadata": "Metadata",
+  "@scanStageMetadata": {},
+  "scanStageAlbumArt": "Album art",
+  "@scanStageAlbumArt": {},
+  "scanStageAccentColor": "Accent color",
+  "@scanStageAccentColor": {},
+  "scanStagePermission": "Permission",
+  "@scanStagePermission": {},
+  "scanErrorMetadata": "Metadata could not be read.",
+  "@scanErrorMetadata": {},
+  "scanErrorAlbumArt": "Album art could not be read.",
+  "@scanErrorAlbumArt": {},
+  "scanErrorAccentColor": "Accent color could not be generated.",
+  "@scanErrorAccentColor": {},
+  "scanErrorPermission": "Audio permission was denied.",
+  "@scanErrorPermission": {},
+  "manageLibraryFolders": "Manage library folders",
+  "@manageLibraryFolders": {},
+  "allowedFileExtensions": "Allowed file extensions",
+  "@allowedFileExtensions": {},
+  "allowedFileExtensionsDescription": "A comma-separated list of allowed file extensions. Lower- or uppercase does not matter. If you are unsure about this, just use the default.",
+  "@allowedFileExtensionsDescription": {},
+  "manageBlockedFiles": "Manage blocked files",
+  "@manageBlockedFiles": {},
+  "numberOfBlockedFiles": "Number of currently blocked files: {blockedFiles}",
+  "@numberOfBlockedFiles": {
+    "placeholders": {
+      "blockedFiles": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "playback": "Playback",
+  "@playback": {},
+  "playAlbumsInOrder": "Play albums in order",
+  "@playAlbumsInOrder": {},
+  "playAlbumsInOrderDescription": "When you click a song in an album the songs will be played in order instead of keeping the previous play mode.",
+  "@playAlbumsInOrderDescription": {},
+  "countSongsPlayed": "Count songs as played after: {percentage}%",
+  "@countSongsPlayed": {
+    "placeholders": {
+      "percentage": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryFolders": "Library Folders",
+  "@libraryFolders": {},
+  "blockedFiles": "Blocked Files",
+  "@blockedFiles": {},
+  "homeCustomization": "Home Customization",
+  "@homeCustomization": {},
+  "albumOfTheDay": "Album of the Day",
+  "@albumOfTheDay": {},
+  "artistOfTheDay": "Artist of the Day",
+  "@artistOfTheDay": {},
+  "shuffleAll": "Shuffle All",
+  "@shuffleAll": {},
+  "history": "History",
+  "@history": {},
+  "addWidgetToHome": "Add a Widget to Your Home Page",
+  "@addWidgetToHome": {},
+  "noPlaylistsYet": "No playlists yet. You can add them in the library.",
+  "@noPlaylistsYet": {},
+  "lastPlayed": "Last played",
+  "@lastPlayed": {},
+  "noHistoryYet": "Nothing to see here yet. Play something.",
+  "@noHistoryYet": {},
+  "allSongs": "All Songs",
+  "@allSongs": {},
+  "song": "Song",
+  "@song": {},
+  "songs": "Songs",
+  "@songs": {},
+  "nSongs": "{count, plural, =0{no songs} =1{one song} other{{count} songs}}",
+  "@nSongs": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "album": "Album",
+  "@album": {},
+  "albums": "Albums",
+  "@albums": {},
+  "artist": "Artist",
+  "@artist": {},
+  "artists": "Artists",
+  "@artists": {},
+  "playlist": "Playlist",
+  "@playlist": {},
+  "playlists": "Playlists",
+  "@playlists": {},
+  "smartlist": "Smartlist",
+  "@smartlist": {},
+  "smartlists": "Smartlists",
+  "@smartlists": {},
+  "noShuffle": "None (keep the current shuffle mode)",
+  "@noShuffle": {},
+  "normalMode": "Normal Mode",
+  "@normalMode": {},
+  "shuffleMode": "Shuffle Mode",
+  "@shuffleMode": {},
+  "favShuffleMode": "Favorite Shuffle Mode",
+  "@favShuffleMode": {},
+  "playlistNormalMode": "Play from the top",
+  "@playlistNormalMode": {},
+  "playlistShuffleMode": "Start shuffle playback",
+  "@playlistShuffleMode": {},
+  "playlistFavShuffleMode": "Start favorite shuffle playback",
+  "@playlistFavShuffleMode": {},
+  "name": "Name",
+  "@name": {},
+  "sortingFilterSettings": "Sorting and Filter Settings",
+  "@sortingFilterSettings": {},
+  "maxNumberEntries": "Maximum number of entries",
+  "@maxNumberEntries": {},
+  "creationDate": "Creation Date",
+  "@creationDate": {},
+  "changeDate": "Change Date",
+  "@changeDate": {},
+  "lastTimePlayed": "Last Time Played",
+  "@lastTimePlayed": {},
+  "ascending": "Ascending",
+  "@ascending": {},
+  "descending": "Descending",
+  "@descending": {},
+  "both": "Both",
+  "@both": {},
+  "playlistsOnly": "Playlists Only",
+  "@playlistsOnly": {},
+  "smartlistsOnly": "Smartlists Only",
+  "@smartlistsOnly": {},
+  "displaySettings": "Display Settings",
+  "@displaySettings": {},
+  "addSmartlist": "Add Smartlist",
+  "@addSmartlist": {},
+  "addPlaylist": "Add Playlist",
+  "@addPlaylist": {},
+  "createPlaylist": "Create Playlist",
+  "@createPlaylist": {},
+  "editPlaylist": "Edit Playlist",
+  "@editPlaylist": {},
+  "customizeCover": "Customize Cover",
+  "@customizeCover": {},
+  "playbackMode": "Playback Mode",
+  "@playbackMode": {},
+  "excludeAllSongs": "Exclude all songs marked for exclusion.",
+  "@excludeAllSongs": {},
+  "excludeInShuffle": "Exclude songs marked for exclusion in shuffle mode.",
+  "@excludeInShuffle": {},
+  "excludeAlways": "Exclude only songs marked as always exclude.",
+  "@excludeAlways": {},
+  "dontExclude": "Don't exclude any songs.",
+  "@dontExclude": {},
+  "filterSettings": "Filter Settings",
+  "@filterSettings": {},
+  "filterLikes": "Likes between {min} and {max}",
+  "@filterLikes": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "minPlayCount": "Minimum play count",
+  "@minPlayCount": {},
+  "maxPlayCount": "Maximum play count",
+  "@maxPlayCount": {},
+  "minYear": "Minimum Year",
+  "@minYear": {},
+  "maxYear": "Maximum Year",
+  "@maxYear": {},
+  "selectArtistsExclude": "Select artists to exclude: {num} selected.",
+  "@selectArtistsExclude": {
+    "placeholders": {
+      "num": {
+        "type": "int"
+      }
+    }
+  },
+  "selectArtistsInclude": "Select artists to include: {num} selected.",
+  "@selectArtistsInclude": {
+    "placeholders": {
+      "num": {
+        "type": "int"
+      }
+    }
+  },
+  "includeAllArtists": "Include all artists if none are selected.",
+  "@includeAllArtists": {},
+  "excludeArtists": "Exclude selected artists",
+  "@excludeArtists": {},
+  "limitSongs": "Limit number of songs",
+  "@limitSongs": {},
+  "orderSettings": "Order Settings",
+  "@orderSettings": {},
+  "orderSettingsDescription": "Reorder options to change priorities.",
+  "@orderSettingsDescription": {},
+  "createSmartlist": "Create Smartlist",
+  "@createSmartlist": {},
+  "editSmartlist": "Edit Smartlist",
+  "@editSmartlist": {},
+  "play": "Play",
+  "@play": {},
+  "nSongsSelected": "{count, plural, =0{no songs selected} =1{one song selected} other{{count} songs selected}}",
+  "@nSongsSelected": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "playNext": "Play next",
+  "@playNext": {},
+  "appendToQueued": "Append to manually queued songs",
+  "@appendToQueued": {},
+  "addToQueue": "Add to queue",
+  "@addToQueue": {},
+  "disc": "Disc",
+  "@disc": {},
+  "blockFromLibrary": "Remove and block from library",
+  "@blockFromLibrary": {},
+  "highlights": "Highlights",
+  "@highlights": {},
+  "shuffle": "Shuffle",
+  "@shuffle": {},
+  "selectArtists": "Select Artists",
+  "@selectArtists": {},
+  "removeFromQueue": "Remove from queue",
+  "@removeFromQueue": {},
+  "currentlyPlaying": "Currently playing",
+  "@currentlyPlaying": {},
+  "nSongsInQueue": "{count, plural, =0{no songs} =1{one song} other{{count} songs}} in queue",
+  "@nSongsInQueue": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "moreAvailable": "{num} more available",
+  "@moreAvailable": {
+    "placeholders": {
+      "num": {
+        "type": "int"
+      }
+    }
+  },
+  "nameMustNotBeEmpty": "The name must not be empty.",
+  "@nameMustNotBeEmpty": {},
+  "artistName": "Artist name",
+  "@artistName": {},
+  "likeCount": "Like count",
+  "@likeCount": {},
+  "playCount": "Play count",
+  "@playCount": {},
+  "songTitle": "Song title",
+  "@songTitle": {},
+  "year": "Year",
+  "@year": {},
+  "timeAdded": "Time added",
+  "@timeAdded": {},
+  "addToPlaylist": "Add to playlist",
+  "@addToPlaylist": {},
+  "removeFromPlaylist": "Remove from playlist",
+  "@removeFromPlaylist": {},
+  "cancel": "Cancel",
+  "@cancel": {},
+  "nextUp": "Next up",
+  "@nextUp": {},
+  "previousSong": "previous",
+  "@previousSong": {},
+  "playedNTimes": "{count, plural, =0{not played yet} =1{played once} other{played {count} times}}",
+  "@playedNTimes": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "alwaysPlayPrevious": "Always play previous song before",
+  "@alwaysPlayPrevious": {},
+  "alwaysPlayNext": "Always play next song after",
+  "@alwaysPlayNext": {},
+  "dontExcludeSong": "Don't exclude this song.",
+  "@dontExcludeSong": {},
+  "excludeShuffleAllSong": "Exclude when shuffling all songs.",
+  "@excludeShuffleAllSong": {},
+  "excludeShuffleSong": "Exclude when shuffling.",
+  "@excludeShuffleSong": {},
+  "alwaysExcludeSong": "Always exclude this song.",
+  "@alwaysExcludeSong": {},
+  "welcomeToMucke": "Welcome to mucke!",
+  "@welcomeToMucke": {},
+  "setupLibrary": "Set up Library",
+  "@setupLibrary": {},
+  "setupLibraryDescription": "Select folders, included file extensions, etc.",
+  "@setupLibraryDescription": {},
+  "importData": "Import data",
+  "@importData": {},
+  "importDataDescription": "Import your data from a previous mucke installation.",
+  "@importDataDescription": {},
+  "yourLibrary": "Your Library:",
+  "@yourLibrary": {},
+  "scan": "Scan",
+  "@scan": {},
+  "noFoldersSelected": "No folders selected so far.",
+  "@noFoldersSelected": {},
+  "addFolder": "Add folder",
+  "@addFolder": {},
+  "availableFromImport": "Available from imported data:",
+  "@availableFromImport": {},
+  "use": "Use",
+  "@use": {},
+  "reset": "Reset",
+  "@reset": {},
+  "blockedFilesDescription": "Blocked files from the imported data. Only exact matches will be excluded from the library scan. Additional files can be blocked later in the app.",
+  "@blockedFilesDescription": {},
+  "importLibData": "Import Library Data",
+  "@importLibData": {},
+  "songMetaData": "Song Metadata",
+  "@songMetaData": {},
+  "metaDataAvailable": "Metadata for {num} songs available",
+  "@metaDataAvailable": {
+    "placeholders": {
+      "num": {
+        "type": "int"
+      }
+    }
+  },
+  "metaDataDescription": "Import likes, blocks etc.",
+  "@metaDataDescription": {},
+  "imported": "Imported",
+  "@imported": {},
+  "importVerb": "Import",
+  "@importVerb": {
+    "description": "This means the verb of importing something - not the noun."
+  },
+  "miscellaneous": "Miscellaneous",
+  "@miscellaneous": {},
+  "exportData": "Export data",
+  "@exportData": {},
+  "saveLogFiles": "Save log files",
+  "@saveLogFiles": {},
+  "saveLogFilesDescription": "This creates a subfolder with the log files in it.",
+  "@saveLogFilesDescription": {},
+  "logFilesSavedTo": "Log files saved to:\n{path}",
+  "@logFilesSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "logFilesSaveFailed": "Saving log files failed!",
+  "@logFilesSaveFailed": {},
+  "exportDescription": "Select the data you want to export. By default, everything is exported. When exporting, you can select a folder for the file to be stored.",
+  "@exportDescription": {},
+  "songsAlbumsArtists": "Songs, Albums, and Artists",
+  "@songsAlbumsArtists": {},
+  "librarySettings": "Library Settings",
+  "@librarySettings": {},
+  "dataExportedTo": "Data exported to:\n{path}",
+  "@dataExportedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "dataExportFailed": "Data export failed!",
+  "@dataExportFailed": {},
+  "yourPlaylists": "Your Playlists",
+  "@yourPlaylists": {},
+  "systemSettings": "System Settings",
+  "@systemSettings": {},
+  "batteryExplanation": "Starting with Android 12, the battery optimization causes an error with the notification after losing the audio focus, for example when receiving a call. Disabling the optimization for mucke solves this issue.",
+  "@batteryExplanation": {},
+  "openBattery": "Open battery settings",
+  "@openBattery": {},
+  "disableBattery": "Disable battery optimization for mucke.",
+  "@disableBattery": {},
+  "disableBatteryDescription": "Disabling battery optimization can solve potential notification issues.",
+  "@disableBatteryDescription": {},
+  "disabledBattery": "Battery optimization is disabled.",
+  "@disabledBattery": {},
+  "manageExternalExplanation": "Granting this permission can improve the speed of library scans significantly. It does not change the behavior of the app otherwise.",
+  "@manageExternalExplanation": {},
+  "grantManagePermission": "Grant permission to manage all files.",
+  "@grantManagePermission": {},
+  "managePermissionSubtitle": "Revoking the permission will result in a restart of the app.",
+  "@managePermissionSubtitle": {},
+  "favorites": "Favorites",
+  "@favorites": {},
+  "favoritesDesc": "Contains all the songs that you like.",
+  "@favoritesDesc": {},
+  "newlyAdded": "Newly added",
+  "@newlyAdded": {},
+  "newlyAddedDesc": "Contains the 100 songs that were added last.",
+  "@newlyAddedDesc": {},
+  "back": "Back",
+  "@back": {},
+  "next": "Next",
+  "@next": {},
+  "finish": "Finish",
+  "@finish": {},
+  "errorReadData": "Error reading data file.",
+  "@errorReadData": {},
+  "createSmartlists": "Create Smartlists",
+  "@createSmartlists": {},
+  "createSmartlistsDesc": "Create suggested smartlists to enhance your listening experience. You can customize these lists later.",
+  "@createSmartlistsDesc": {},
+  "create": "Create",
+  "@create": {},
+  "created": "Created",
+  "@created": {},
+  "viewLyrics": "View lyrics",
+  "@viewLyrics": {},
+  "whatsNew": "What's new",
+  "@whatsNew": {},
+  "whatsNewInVersion": "What's new in {version}",
+  "@whatsNewInVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "1.6.0"
+      }
+    }
+  },
+  "whatsNewDescription": "Here is what changed in this version.",
+  "@whatsNewDescription": {},
+  "autoDismissWhatsNew": "Dismiss automatically",
+  "@autoDismissWhatsNew": {},
+  "autoDismissWhatsNewDescription": "Hide this widget from the home page after the release notes have been viewed.",
+  "@autoDismissWhatsNewDescription": {},
+  "dismiss": "Dismiss",
+  "@dismiss": {},
+  "releaseNoteAdded": "New",
+  "@releaseNoteAdded": {},
+  "releaseNoteChanged": "Changed",
+  "@releaseNoteChanged": {},
+  "releaseNoteFixed": "Fixed",
+  "@releaseNoteFixed": {}
+}

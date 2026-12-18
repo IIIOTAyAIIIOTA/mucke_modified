@@ -1,0 +1,41 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = '../build'
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(':app')
+}
+
+subprojects { sub ->
+    if (sub.name == 'haudiotagger') {
+        def applyToolchainFix = {
+            def kotlinExt = sub.extensions.findByName('kotlin')
+            if (kotlinExt != null) {
+                kotlinExt.jvmToolchain(21)
+                def jvmTargetClass = kotlinExt.class.classLoader.loadClass('org.jetbrains.kotlin.gradle.dsl.JvmTarget')
+                def jvm17 = jvmTargetClass.getField('JVM_17').get(null)
+                kotlinExt.compilerOptions.jvmTarget.set(jvm17)
+            }
+            def javaExt = sub.extensions.findByName('java')
+            if (javaExt != null) {
+                javaExt.toolchain.languageVersion.set(JavaLanguageVersion.of(21))
+            }
+        }
+        if (sub.state.executed) {
+            applyToolchainFix()
+        } else {
+            sub.afterEvaluate { applyToolchainFix() }
+        }
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

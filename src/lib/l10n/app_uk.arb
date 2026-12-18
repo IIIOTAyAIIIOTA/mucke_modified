@@ -1,0 +1,326 @@
+{
+    "home": "Головна",
+    "settings": "Налаштування",
+    "library": "Бібліотека",
+    "manageLibraryFolders": "Керування папками бібліотеки",
+    "allowedFileExtensions": "Допустимі розширення файлів",
+    "allowedFileExtensionsDescription": "Список дозволених розширень файлів через кому. Малі чи великі літери не мають значення. Якщо ви не впевнені в цьому, просто використовуйте значення за замовчуванням.",
+    "numberOfBlockedFiles": "Кількість заблокованих на даний момент файлів: {blockedFiles}",
+    "@numberOfBlockedFiles": {
+        "placeholders": {
+            "blockedFiles": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "playAlbumsInOrder": "Відтворювати альбоми по порядку",
+    "countSongsPlayed": "Порахуйте пісні, які були відтворені після: {percentage}%",
+    "@countSongsPlayed": {
+        "placeholders": {
+            "percentage": {
+                "type": "int"
+            }
+        }
+    },
+    "libraryFolders": "Теки бібліотеки",
+    "homeCustomization": "Налаштування Головної сторінки",
+    "albumOfTheDay": "Альбом дня",
+    "noPlaylistsYet": "Поки що немає плейлистів. Ви можете додати їх у бібліотеці.",
+    "lastPlayed": "Останнє відтворення",
+    "allSongs": "Всі пісні",
+    "song": "Пісня",
+    "songs": "Пісні",
+    "album": "Альбом",
+    "albums": "Альбоми",
+    "artist": "Виконавець",
+    "artists": "Виконавці",
+    "playlist": "Список відтворення",
+    "playlists": "Списки відтворення",
+    "smartlist": "Розумний список",
+    "smartlists": "Розумні списки",
+    "noShuffle": "Ні (зберегти поточний режим перемішування)",
+    "shuffleMode": "Режим перемішування",
+    "name": "Ім'я",
+    "sortingFilterSettings": "Налаштування сортування та фільтрів",
+    "changeDate": "Дата зміни",
+    "lastTimePlayed": "Востаннє відтворено",
+    "ascending": "За зростанням",
+    "descending": "За спаданням",
+    "playlistsOnly": "Тільки списки відтворення",
+    "smartlistsOnly": "Тільки розумні списки",
+    "addSmartlist": "Додати розумний список",
+    "addPlaylist": "Додати список відтворення",
+    "customizeCover": "Налаштувати обкладинку",
+    "playbackMode": "Режим відтворення",
+    "excludeAllSongs": "Виключіть всі пісні, позначені для виключення.",
+    "dontExclude": "Не виключати жодної пісні.",
+    "filterSettings": "Налаштування фільтрів",
+    "filterLikes": "Вподобання між {min} та {max}",
+    "@filterLikes": {
+        "placeholders": {
+            "min": {
+                "type": "int"
+            },
+            "max": {
+                "type": "int"
+            }
+        }
+    },
+    "minPlayCount": "Мінімальна кількість відтворення",
+    "minYear": "Мінімальний рік",
+    "maxYear": "Максимальний рік",
+    "includeAllArtists": "Включити всіх виконавців, якщо жоден не був вибраний.",
+    "limitSongs": "Обмеження на кількість пісень",
+    "orderSettings": "Сортування",
+    "orderSettingsDescription": "Перевпорядкуйте варіанти, щоб змінити пріоритети.",
+    "editSmartlist": "Редагувати розумний список",
+    "play": "Грати",
+    "playNext": "Грати далі",
+    "appendToQueued": "Додати до пісні, поставлених у чергу вручну",
+    "addToQueue": "Додати в чергу",
+    "disc": "Диск",
+    "highlights": "Основні моменти",
+    "shuffle": "Перемішати",
+    "selectArtists": "Вибрати виконавців",
+    "removeFromQueue": "Видалити з черги",
+    "currentlyPlaying": "Зараз грає",
+    "moreAvailable": "Доступно ще {num}",
+    "@moreAvailable": {
+        "placeholders": {
+            "num": {
+                "type": "int"
+            }
+        }
+    },
+    "nameMustNotBeEmpty": "Ім'я не повинно бути порожнім.",
+    "artistName": "Ім'я виконавця",
+    "likeCount": "Кількість вподобань",
+    "songTitle": "Назва пісні",
+    "year": "Рік",
+    "timeAdded": "Час додавання",
+    "addToPlaylist": "Додати до списку відтворення",
+    "previousSong": "попередня",
+    "playedNTimes": "{count, plural, =0{ще не відтворено} =1{відтворено один раз} other{відтворено {count} разів}}",
+    "@playedNTimes": {
+        "placeholders": {
+            "count": {
+                "type": "num"
+            }
+        }
+    },
+    "alwaysPlayPrevious": "Завжди відтворювати попередню пісню",
+    "alwaysPlayNext": "Завжди відтворювати наступну пісню",
+    "dontExcludeSong": "Не виключати цю пісню.",
+    "excludeShuffleSong": "Виключити при перемішуванні.",
+    "customizeHomePage": "Налаштувати Головну сторінку",
+    "playback": "Відтворення",
+    "noSongsYet": "Схоже, у вашій бібліотеці немає жодної пісні: Перейдіть до налаштувань, додайте теки з музикою та оновіть бібліотеку.",
+    "updateLibrary": "Оновити бібліотеку",
+    "artistsAlbumsSongs": "{artistCount} виконавці, {albumCount} альбоми, {songCount} пісні",
+    "@artistsAlbumsSongs": {
+        "placeholders": {
+            "artistCount": {
+                "type": "int",
+                "example": "3"
+            },
+            "albumCount": {
+                "type": "int",
+                "example": "6"
+            },
+            "songCount": {
+                "type": "int",
+                "example": "60"
+            }
+        }
+    },
+    "search": "Пошук",
+    "manageBlockedFiles": "Керування заблокованими файлами",
+    "playAlbumsInOrderDescription": "Коли ви натискаєте на пісню в альбомі, пісні відтворюватимуться по порядку, замість того, щоб зберігати попередній режим відтворення.",
+    "blockedFiles": "Заблоковані файли",
+    "history": "Історія",
+    "createPlaylist": "Створити список відтворення",
+    "artistOfTheDay": "Виконавець дня",
+    "shuffleAll": "Перемішати все",
+    "noHistoryYet": "Поки що тут нема на що дивитися. Відтворіть що-небудь.",
+    "addWidgetToHome": "Додати віджет на Головну сторінку",
+    "selectArtistsExclude": "Виберіть виконавців, яких потрібно виключити: {num} вибрано.",
+    "@selectArtistsExclude": {
+        "placeholders": {
+            "num": {
+                "type": "int"
+            }
+        }
+    },
+    "normalMode": "Звичайний режим",
+    "favShuffleMode": "Улюблений режим перемішування",
+    "nSongs": "{count, plural, =0{немає пісень} =1{одна пісня} other{{count} пісні}}",
+    "@nSongs": {
+        "placeholders": {
+            "count": {
+                "type": "num"
+            }
+        }
+    },
+    "maxNumberEntries": "Максимальна кількість записів",
+    "displaySettings": "Налаштування дисплею",
+    "creationDate": "Дата створення",
+    "both": "Обидва",
+    "editPlaylist": "Редагувати список відтворення",
+    "excludeInShuffle": "Виключити пісні, позначені для виключення в режимі перемішування.",
+    "excludeAlways": "Виключати лише пісні, позначені як завжди виключати.",
+    "maxPlayCount": "Максимальна кількість відтворення",
+    "selectArtistsInclude": "Виберіть виконавців, яких потрібно включити: {num} вибрано.",
+    "@selectArtistsInclude": {
+        "placeholders": {
+            "num": {
+                "type": "int"
+            }
+        }
+    },
+    "excludeArtists": "Виключити вибраних виконавців",
+    "nSongsSelected": "{count, plural, =0{пісні не вибрано} =1{вибрано одну пісню} other{вибрано {count} пісень}}",
+    "@nSongsSelected": {
+        "placeholders": {
+            "count": {
+                "type": "num"
+            }
+        }
+    },
+    "createSmartlist": "Створити розумний список",
+    "blockFromLibrary": "Видалити та заблокувати з бібліотеки",
+    "nSongsInQueue": "{count, plural, =0{немає пісень} =1{одна пісня} other{{count} пісні}}в черзі",
+    "@nSongsInQueue": {
+        "placeholders": {
+            "count": {
+                "type": "num"
+            }
+        }
+    },
+    "removeFromPlaylist": "Видалити зі списку відтворення",
+    "playCount": "Кількість відтворень",
+    "cancel": "Скасувати",
+    "nextUp": "Далі",
+    "excludeShuffleAllSong": "Виключити під час перемішування всіх пісень.",
+    "alwaysExcludeSong": "Завжди виключати цю пісню.",
+    "welcomeToMucke": "Ласкаво просимо до mucke!",
+    "setupLibraryDescription": "Виберіть теки, розширення включених файлів тощо.",
+    "importData": "Імпорт даних",
+    "importDataDescription": "Імпортуйте дані з попереднього встановлення mucke.",
+    "setupLibrary": "Налаштувати бібліотеку",
+    "scan": "Сканувати",
+    "addFolder": "Додати теку",
+    "availableFromImport": "Доступно з імпортованих даних:",
+    "use": "Використовувати",
+    "reset": "Скинути",
+    "blockedFilesDescription": "Заблоковані файли з імпортованих даних. Тільки точні збіги будуть виключені зі сканування бібліотеки. Додаткові файли можна заблокувати пізніше в застосунку.",
+    "songMetaData": "Метадані пісні",
+    "metaDataAvailable": "Доступні метадані для {num} пісень",
+    "@metaDataAvailable": {
+        "placeholders": {
+            "num": {
+                "type": "int"
+            }
+        }
+    },
+    "metaDataDescription": "Імпорт лайків, блоків і т.д.",
+    "songsAlbumsArtists": "Пісні, альбоми та виконавці",
+    "librarySettings": "Налаштування бібліотеки",
+    "dataExportedTo": "Дані експортовано в:\n{path}",
+    "@dataExportedTo": {
+        "placeholders": {
+            "path": {
+                "type": "String"
+            }
+        }
+    },
+    "yourLibrary": "Ваша бібліотека:",
+    "noFoldersSelected": "Поки що не вибрано жодної теки.",
+    "importLibData": "Імпорт даних бібліотеки",
+    "imported": "Імпортовано",
+    "importVerb": "Імпортувати",
+    "@importVerb": {
+        "description": "This means the verb of importing something - not the noun."
+    },
+    "miscellaneous": "Різне",
+    "exportData": "Експорт даних",
+    "exportDescription": "Виберіть дані, які ви хочете експортувати. За замовчуванням експортується все. Під час експорту ви можете вибрати теку для збереження файлу.",
+    "dataExportFailed": "Не вдалося експортувати дані!",
+    "openBattery": "Відкрити налаштування батареї",
+    "disabledBattery": "Оптимізацію батареї вимкнено.",
+    "yourPlaylists": "Ваші списки відтворення",
+    "batteryExplanation": "Починаючи з Android 12, оптимізація заряду акумулятора спричиняє помилку сповіщення після втрати фокусу звуку, наприклад, при отриманні дзвінка. Вимкнення оптимізації для mucke вирішує цю проблему.",
+    "disableBattery": "Вимкнути оптимізацію акумулятора для mucke.",
+    "favorites": "Улюблене",
+    "newlyAdded": "Нещодавно додано",
+    "back": "Назад",
+    "next": "Далі",
+    "finish": "Кінець",
+    "favoritesDesc": "Містить усі пісні, які вам подобаються.",
+    "errorReadData": "Помилка читання файлу даних.",
+    "newlyAddedDesc": "Містить 100 пісень, доданих останніми.",
+    "createSmartlists": "Створити розумні списки",
+    "createSmartlistsDesc": "Створюйте запропоновані розумні списки, щоб покращити свій досвід прослуховування. Ці списки можна налаштувати пізніше.",
+    "create": "Створити",
+    "created": "Створено",
+    "systemSettings": "Системні налаштування",
+    "manageExternalExplanation": "Надання цього дозволу може значно покращити швидкість сканування бібліотеки. Це не змінює поведінку застосунку.",
+    "grantManagePermission": "Надати дозвіл на управління всіма файлами.",
+    "managePermissionSubtitle": "Скасування дозволу призведе до перезавантаження застосунку.",
+    "disableBatteryDescription": "Вимкнення оптимізації акумулятора може вирішити потенційні проблеми зі сповіщеннями.",
+    "playlistNormalMode": "Грати спочатку",
+    "playlistShuffleMode": "Увімкнути перемішування",
+    "playlistFavShuffleMode": "Увімкнути перемішування улюбленого",
+    "saveLogFiles": "Зберегти файли журналів",
+    "saveLogFilesDescription": "Це створює підтеку з файлами журналів у ній.",
+    "logFilesSavedTo": "Файли журналів збережено в:\n{path}",
+    "@logFilesSavedTo": {
+        "placeholders": {
+            "path": {
+                "type": "String"
+            }
+        }
+    },
+    "logFilesSaveFailed": "Помилка збереження файлів журналу!",
+    "rescanAll": "Пересканувати всі файли (повільно)",
+    "scanSuccessful": "Сканування бібліотеки завершено.",
+    "scanFailed": "{count, plural, one{{count} помилка сканування} few{{count} помилки сканування} other{{count} помилок сканування}}",
+    "@scanFailed": {
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "scanPermissionDenied": "Для сканування бібліотеки потрібен дозвіл на доступ до аудіо.",
+    "scanErrorDetails": "Подробиці",
+    "scanFailures": "Помилки сканування",
+    "scanFailureStage": "Етап",
+    "scanStageMetadata": "Метадані",
+    "scanStageAlbumArt": "Обкладинка альбому",
+    "scanStageAccentColor": "Акцентний колір",
+    "scanStagePermission": "Дозвіл",
+    "scanErrorMetadata": "Не вдалося прочитати метадані.",
+    "scanErrorAlbumArt": "Не вдалося прочитати обкладинку альбому.",
+    "scanErrorAccentColor": "Не вдалося згенерувати акцентний колір.",
+    "scanErrorPermission": "У доступі до аудіо було відмовлено.",
+    "viewLyrics": "Переглянути текст пісні",
+    "whatsNew": "Що нового",
+    "whatsNewInVersion": "Що нового у {version}",
+    "@whatsNewInVersion": {
+        "placeholders": {
+            "version": {
+                "type": "String",
+                "example": "1.6.0"
+            }
+        }
+    },
+    "whatsNewDescription": "Ось що змінилося в цій версії.",
+    "autoDismissWhatsNew": "Автовідхилення",
+    "autoDismissWhatsNewDescription": "Приховати цей віджет з головної сторінки після перегляду інформації про оновлення.",
+    "dismiss": "Відхилити",
+    "releaseNoteAdded": "Нове",
+    "releaseNoteChanged": "Змінено",
+    "releaseNoteFixed": "Виправлено"
+}
